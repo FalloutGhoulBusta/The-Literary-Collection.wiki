@@ -232,56 +232,7 @@ The project uses a simple, logical directory structure.
     *   `script.js`: Main JavaScript logic.
     *   `styles.css`: All CSS styling.
 
-Directory structure visualization:
-```svg
-<svg width="300" height="220" xmlns="http://www.w3.org/2000/svg">
-  <style>
-    .node { fill: #e0e0e0; stroke: #333; stroke-width: 1; }
-    .dir { fill: #c0c0c0; stroke: #333; stroke-width: 1; }
-    .text { font-family: sans-serif; font-size: 12px; fill: #000; }
-    .line { stroke: #666; stroke-width: 1; }
-  </style>
-  <rect x="10" y="10" width="150" height="200" class="dir"/>
-  <text x="20" y="30" class="text">The-Literary-Collection/</text>
-
-  <line x1="20" y1="40" x2="40" y2="50" class="line"/>
-  <rect x="40" y="40" width="100" height="20" class="node"/>
-  <text x="50" y="55" class="text">README.md</text>
-
-  <line x1="20" y1="40" x2="40" y2="70" class="line"/>
-  <rect x="40" y="60" width="100" height="20" class="dir"/>
-  <text x="50" y="75" class="text">images/</text>
-
-  <line x1="50" y1="75" x2="70" y2="85" class="line"/>
-  <text x="80" y="90" class="text">*.jpg (covers)</text>
-
-  <line x1="50" y1="75" x2="70" y2="105" class="line"/>
-   <rect x="70" y="95" width="80" height="20" class="dir"/>
-   <text x="80" y="110" class="text">icons/</text>
-    <line x1="80" y1="110" x2="100" y2="120" class="line"/>
-    <text x="110" y="125" class="text">search.svg</text>
-
-  <line x1="50" y1="75" x2="70" y2="140" class="line"/>
-  <text x="80" y="145" class="text">favicon.*</text>
-
-  <line x1="20" y1="40" x2="40" y2="160" class="line"/>
-  <rect x="40" y="150" width="100" height="20" class="node"/>
-  <text x="50" y="165" class="text">index.html</text>
-
-  <line x1="20" y1="40" x2="40" y2="180" class="line"/>
-  <rect x="40" y="170" width="100" height="20" class="node"/>
-  <text x="50" y="185" class="text">info.html</text>
-
-   <line x1="20" y1="40" x2="180" y2="50" class="line"/>
-  <rect x="180" y="40" width="100" height="20" class="node"/>
-  <text x="190" y="55" class="text">script.js</text>
-
-   <line x1="20" y1="40" x2="180" y2="70" class="line"/>
-  <rect x="180" y="60" width="100" height="20" class="node"/>
-  <text x="190" y="75" class="text">styles.css</text>
-
-</svg>
-```
+## Directory structure visualization  ![Directory Structure](../images/file_tree.svg)
 
 ## 5. Usage Instructions
 
