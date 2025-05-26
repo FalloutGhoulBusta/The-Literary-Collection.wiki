@@ -234,7 +234,7 @@ The project uses a simple, logical directory structure.
 
 ## Directory structure visualization
 
-![Directory Structure](https://raw.githubusercontent.com/FalloutGhoulBusta/The-Literary-Collection/main/images/file_tree.svg)
+https://raw.githubusercontent.com/FalloutGhoulBusta/The-Literary-Collection/refs/heads/master/images/file_tree.svg
 
 ## 5. Usage Instructions
 
