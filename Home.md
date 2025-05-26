@@ -232,7 +232,9 @@ The project uses a simple, logical directory structure.
     *   `script.js`: Main JavaScript logic.
     *   `styles.css`: All CSS styling.
 
-## Directory structure visualization  ![Directory Structure](../images/file_tree.svg)
+## Directory structure visualization
+
+![Directory Structure](../images/file_tree.svg)
 
 ## 5. Usage Instructions
 
